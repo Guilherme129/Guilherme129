@@ -40,7 +40,6 @@ Busco constantemente aprimorar meus conhecimentos técnicos e transformar ideias
 
 ## 🌎 Idiomas
 
-- Português — Nativo
 - Inglês — Intermediário
 
 ---
